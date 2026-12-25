@@ -8,7 +8,8 @@ I like turning complex problems into fast, reliable products — from reusable c
 - 💼 3+ years as a frontend & full-stack developer (React · Next.js · NestJS)
 - 🌱 Going deeper into data science, AI and workflow automation
 - 🌍 Nuremberg, Germany · English (C1) · German (A2, improving)
-- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/abdullah-akhlaq)
+- 🔗 Portfolio: [abdullah-akhlaq-portfolio.vercel.app](https://abdullah-akhlaq-portfolio.vercel.app/)
+- 💬 [LinkedIn](https://www.linkedin.com/in/abdullah-akhlaq) · 📫 abdullahakhlaq72@gmail.com
 
 ## 🛠️ Tech stack
 
